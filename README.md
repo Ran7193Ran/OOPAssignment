@@ -68,6 +68,7 @@ git pull origin main
 3. Push your changes to GitHub after completing your work.
 4. Avoid editing the same files simultaneously to reduce merge conflicts.
 5. Communicate with your teammates before modifying shared modules.
+6. Make sure you do in your branches and push regularly into your own branches.
 
 ### Basic Git Commands
 
